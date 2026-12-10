@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+tb/sim_build/
+tb/results.xml
+tb/__pycache__/
+*.fst
+*.vcd
+*.zip
